@@ -1,0 +1,10 @@
+<?php
+/** @package Acrihoch */
+defined( 'ABSPATH' ) || exit;
+
+/** Bounded, lock-protected status requery service. */
+class ACRIHOCH_StatusChecks {
+	const MAX = 6;
+	public static function schedule( $provider, $reference, $delay = 300 ) { $hook = 'acrihoch_status_check'; $args = array( 'provider' => $provider, 'reference' => $reference ); if ( function_exists( 'as_has_scheduled_action' ) && as_has_scheduled_action( $hook, $args, 'acrirail-hosted-checkout-for-woocommerce' ) ) { return; } if ( function_exists( 'as_schedule_single_action' ) ) { as_schedule_single_action( time() + (int) $delay, $hook, $args, 'acrirail-hosted-checkout-for-woocommerce' ); } elseif ( ! wp_next_scheduled( $hook, array( $provider, $reference ) ) ) { wp_schedule_single_event( time() + (int) $delay, $hook, array( $provider, $reference ) ); } }
+	public static function run( $provider, $reference ) { $row = ACRIHOCH_Store::get( $provider, $reference ); if ( ! $row || (int) $row['status_checks'] >= self::MAX || in_array( $row['status'], array( 'success', 'failed', 'abandoned', 'reversed' ), true ) ) { return; } $order = wc_get_order( (int) $row['order_id'] ); if ( ! $order ) { return; } $adapter = ACRIHOCH_Router::adapter( $provider ); if ( ! $adapter ) { return; } $count = (int) $row['status_checks'] + 1; ACRIHOCH_Store::upsert( $provider, $reference, array( 'status_checks' => $count, 'last_status_check' => current_time( 'mysql', true ), 'check_state' => $count >= self::MAX ? 'exhausted' : 'checking' ) ); $outcome = ACRIHOCH_Engine::verify_order( $order, 'status-check', array() ); if ( 'pending' === $outcome && $count < self::MAX ) { self::schedule( $provider, $reference, 300 ); } elseif ( 'pending' === $outcome && $count >= self::MAX ) { $order->update_status( 'on-hold', sprintf( /* translators: 1: payment provider name, 2: payment reference */ __( '%1$s status check ended after 6 attempts without a final status (reference %2$s).', 'acrirail-hosted-checkout-for-woocommerce' ), $adapter->label(), $reference ) ); $order->update_meta_data( '_acrihoch_status_check_exhausted', 'yes' ); $order->save(); } }
+}

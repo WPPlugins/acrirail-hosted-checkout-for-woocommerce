@@ -1,0 +1,664 @@
+# Copyright (C) 2026 Vant, Inc.
+# This file is distributed under the same license as the Acrirail Hosted Checkout for WooCommerce plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Acrirail Hosted Checkout for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://vanthq.io\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-24 20:45+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Domain: acrirail-hosted-checkout-for-woocommerce\n"
+
+#: acrirail-hosted-checkout-for-woocommerce.php:76
+msgid "Every five minutes"
+msgstr ""
+
+#: acrirail-hosted-checkout-for-woocommerce.php:103
+msgid "Acrirail Hosted Checkout for WooCommerce requires WooCommerce to be active."
+msgstr ""
+
+#: acrirail-hosted-checkout-for-woocommerce.php:117
+msgid "Deactivate Cray Secure Payments first; your settings and orders will be carried over."
+msgstr ""
+
+#: src/Adapters/AbstractAdapter.php:13
+msgid "Refunds are not configured for this provider."
+msgstr ""
+
+#: src/Adapters/Cray/Adapter.php:23
+#: src/Adapters/Dodo/Adapter.php:21
+msgid "Payment initialization failed."
+msgstr ""
+
+#: src/Adapters/Flutterwave/Adapter.php:17
+msgid "Order %s"
+msgstr ""
+
+#: src/Adapters/Flutterwave/Adapter.php:20
+#: src/Adapters/Paystack/Adapter.php:22
+msgid "Payment initialization failed"
+msgstr ""
+
+#: src/Adapters/Flutterwave/Adapter.php:33
+#: src/Adapters/Paystack/Adapter.php:36
+msgid "Refund request failed."
+msgstr ""
+
+#: src/Cli/Commands.php:8
+msgid "Acrirail configuration check"
+msgstr ""
+
+#: src/Cli/Commands.php:8
+msgid "enabled"
+msgstr ""
+
+#: src/Cli/Commands.php:8
+msgid "disabled"
+msgstr ""
+
+#: src/Cli/Commands.php:8
+msgid "%1$s: %2$s, currencies %3$s"
+msgstr ""
+
+#: src/Cli/Commands.php:8
+msgid "No secrets printed."
+msgstr ""
+
+#: src/Cli/Commands.php:9
+msgid "Dry run complete."
+msgstr ""
+
+#: src/Cli/Commands.php:9
+msgid "Migration complete."
+msgstr ""
+
+#: src/Cli/Commands.php:10
+msgid "Would inspect order %s"
+msgstr ""
+
+#: src/Cli/Commands.php:10
+msgid "Order missing"
+msgstr ""
+
+#: src/Cli/Commands.php:10
+msgid "accepted"
+msgstr ""
+
+#: src/Cli/Commands.php:12
+msgid "Would check %s"
+msgstr ""
+
+#: src/Cli/Commands.php:12
+msgid "Reconcile complete."
+msgstr ""
+
+#: src/Cli/Commands.php:13
+msgid "Would query order %s (read-only backfill)."
+msgstr ""
+
+#: src/Cli/Commands.php:13
+msgid "Backfill inspected %s orders; order statuses were not changed."
+msgstr ""
+
+#: src/Cli/Commands.php:14
+msgid "Failure reason fill complete; order statuses were not changed."
+msgstr ""
+
+#: src/Core/Support.php:208
+msgid "Provider server error"
+msgstr ""
+
+#: src/Gateways/Blocks.php:11
+#: src/Gateways/Gateway.php:8
+#: src/Gateways/Gateway.php:9
+msgid "Pay with %s"
+msgstr ""
+
+#: src/Gateways/Blocks.php:12
+#: src/Gateways/Gateway.php:8
+#: src/Gateways/Gateway.php:9
+msgid "You will be taken to %s to complete payment."
+msgstr ""
+
+#: src/Gateways/Gateway.php:8
+msgid "Hosted checkout through %s with server-side payment verification."
+msgstr ""
+
+#: src/Gateways/Gateway.php:9
+msgid "Enable"
+msgstr ""
+
+#: src/Gateways/Gateway.php:9
+msgid "Enable this payment method"
+msgstr ""
+
+#: src/Gateways/Gateway.php:9
+msgid "Title"
+msgstr ""
+
+#: src/Gateways/Gateway.php:9
+msgid "Description"
+msgstr ""
+
+#: src/Gateways/Gateway.php:12
+msgid "We are confirming your payment. The order will update automatically when the provider confirms it."
+msgstr ""
+
+#: src/Gateways/Gateway.php:12
+msgid "The payment was not completed. Please try again."
+msgstr ""
+
+#: src/Gateways/Gateway.php:13
+#: src/Resolution/Engine.php:14
+msgid "Order not found."
+msgstr ""
+
+#: src/Gateways/Gateway.php:13
+msgid "Refunds are not supported."
+msgstr ""
+
+#: src/Insights/Admin.php:20
+msgid "Check payment status"
+msgstr ""
+
+#: src/Insights/Admin.php:20
+msgid "Accept payment with shortfall"
+msgstr ""
+
+#: src/Insights/Admin.php:24
+#: src/Insights/Admin.php:55
+msgid "Acrirail Hosted Checkout"
+msgstr ""
+
+#: src/Insights/Admin.php:24
+msgid "Acrirail"
+msgstr ""
+
+#: src/Insights/Admin.php:25
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: src/Insights/Admin.php:53
+#: src/Insights/Admin.php:111
+msgid "Insights"
+msgstr ""
+
+#: src/Insights/Admin.php:53
+#: src/Insights/Admin.php:107
+msgid "Setup wizard"
+msgstr ""
+
+#: src/Insights/Admin.php:53
+#: src/Insights/Admin.php:109
+msgid "Currency routing"
+msgstr ""
+
+#: src/Insights/Admin.php:53
+msgid "Providers"
+msgstr ""
+
+#: src/Insights/Admin.php:54
+#: src/Insights/Admin.php:114
+msgid "CSV downloads"
+msgstr ""
+
+#: src/Insights/Admin.php:60
+msgid "Environment"
+msgstr ""
+
+#: src/Insights/Admin.php:61
+msgid "Secret key"
+msgstr ""
+
+#: src/Insights/Admin.php:62
+msgid "Verification hash"
+msgstr ""
+
+#: src/Insights/Admin.php:63
+msgid "Webhook key"
+msgstr ""
+
+#: src/Insights/Admin.php:64
+msgid "Webhook secret"
+msgstr ""
+
+#: src/Insights/Admin.php:65
+msgid "API key"
+msgstr ""
+
+#: src/Insights/Admin.php:66
+msgid "Product ID"
+msgstr ""
+
+#: src/Insights/Admin.php:67
+msgid "Subaccount token"
+msgstr ""
+
+#: src/Insights/Admin.php:68
+msgid "Channels"
+msgstr ""
+
+#: src/Insights/Admin.php:69
+msgid "Payment options"
+msgstr ""
+
+#: src/Insights/Admin.php:70
+msgid "Payment mode"
+msgstr ""
+
+#: src/Insights/Admin.php:71
+msgid "Fee bearer"
+msgstr ""
+
+#: src/Insights/Admin.php:72
+msgid "Amount format"
+msgstr ""
+
+#: src/Insights/Admin.php:73
+msgid "Whole-unit totals"
+msgstr ""
+
+#: src/Insights/Admin.php:74
+msgid "Enabled"
+msgstr ""
+
+#: src/Insights/Admin.php:85
+msgid "Test"
+msgstr ""
+
+#: src/Insights/Admin.php:85
+msgid "Live"
+msgstr ""
+
+#: src/Insights/Admin.php:86
+msgid "Hosted"
+msgstr ""
+
+#: src/Insights/Admin.php:86
+msgid "Direct"
+msgstr ""
+
+#: src/Insights/Admin.php:87
+msgid "Merchant"
+msgstr ""
+
+#: src/Insights/Admin.php:87
+msgid "Customer"
+msgstr ""
+
+#: src/Insights/Admin.php:88
+msgid "Minor-unit number"
+msgstr ""
+
+#: src/Insights/Admin.php:88
+msgid "Major-unit string"
+msgstr ""
+
+#: src/Insights/Admin.php:89
+msgid "No"
+msgstr ""
+
+#: src/Insights/Admin.php:89
+msgid "Yes"
+msgstr ""
+
+#: src/Insights/Admin.php:95
+msgid "(saved; blank keeps it)"
+msgstr ""
+
+#: src/Insights/Admin.php:95
+msgid "Clear"
+msgstr ""
+
+#: src/Insights/Admin.php:100
+msgid "You need: secret key and webhook key"
+msgstr ""
+
+#: src/Insights/Admin.php:100
+msgid "You need: secret key"
+msgstr ""
+
+#: src/Insights/Admin.php:100
+msgid "You need: secret key and verification hash"
+msgstr ""
+
+#: src/Insights/Admin.php:100
+msgid "You need: API key, webhook secret and product ID"
+msgstr ""
+
+#: src/Insights/Admin.php:103
+msgid "Enable provider"
+msgstr ""
+
+#: src/Insights/Admin.php:103
+msgid "supported: %s"
+msgstr ""
+
+#: src/Insights/Admin.php:105
+msgid "Webhook URL:"
+msgstr ""
+
+#: src/Insights/Admin.php:105
+msgid "Legacy Cray alias:"
+msgstr ""
+
+#: src/Insights/Admin.php:107
+msgid "Store country: %1$s. Store currency: %2$s."
+msgstr ""
+
+#: src/Insights/Admin.php:107
+msgid "Secrets are encrypted and never displayed after saving."
+msgstr ""
+
+#: src/Insights/Admin.php:107
+msgid "Save and continue to routing"
+msgstr ""
+
+#: src/Insights/Admin.php:107
+msgid "Import existing Cray data"
+msgstr ""
+
+#: src/Insights/Admin.php:108
+msgid "Provider settings"
+msgstr ""
+
+#: src/Insights/Admin.php:108
+msgid "Save settings"
+msgstr ""
+
+#: src/Insights/Admin.php:109
+msgid "Choose the primary and fallback order for every currency you accept."
+msgstr ""
+
+#: src/Insights/Admin.php:109
+msgid "Checkout mode"
+msgstr ""
+
+#: src/Insights/Admin.php:109
+msgid "A: routed provider list"
+msgstr ""
+
+#: src/Insights/Admin.php:109
+msgid "B: customer chooses a configured provider"
+msgstr ""
+
+#: src/Insights/Admin.php:109
+#: src/Insights/Admin.php:111
+msgid "Currency"
+msgstr ""
+
+#: src/Insights/Admin.php:109
+msgid "Primary"
+msgstr ""
+
+#: src/Insights/Admin.php:109
+msgid "Fallback 1"
+msgstr ""
+
+#: src/Insights/Admin.php:109
+msgid "Fallback 2"
+msgstr ""
+
+#: src/Insights/Admin.php:109
+msgid "Save currency routing"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+msgid "Range"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+msgid "Today"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+msgid "Last 7 days"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+msgid "Last 30 days"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+msgid "This month"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+msgid "All time"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+msgid "Custom range"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+#: src/Insights/Admin.php:114
+msgid "From"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+#: src/Insights/Admin.php:114
+msgid "To"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+#: src/Insights/Admin.php:111
+msgid "Provider"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+msgid "All"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+msgid "Apply"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+msgid "Started"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+msgid "Successful"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+msgid "Failed"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+msgid "Pending"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+msgid "Abandoned"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+msgid "Needs review"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+msgid "gross %1$s, net %2$s"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+msgid "Status"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+msgid "Amount"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+#: src/Insights/Admin.php:112
+msgid "Reason"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+msgid "Reference"
+msgstr ""
+
+#: src/Insights/Admin.php:111
+msgid "No payment attempts in this range."
+msgstr ""
+
+#: src/Insights/Admin.php:112
+msgid "Daily balance"
+msgstr ""
+
+#: src/Insights/Admin.php:112
+msgid "Date"
+msgstr ""
+
+#: src/Insights/Admin.php:112
+msgid "Currency totals"
+msgstr ""
+
+#: src/Insights/Admin.php:112
+msgid "Accepted shortfall"
+msgstr ""
+
+#: src/Insights/Admin.php:112
+msgid "Balance"
+msgstr ""
+
+#: src/Insights/Admin.php:112
+msgid "%1$s %2$s / net %3$s"
+msgstr ""
+
+#: src/Insights/Admin.php:112
+msgid "Balanced"
+msgstr ""
+
+#: src/Insights/Admin.php:112
+msgid "Review"
+msgstr ""
+
+#: src/Insights/Admin.php:112
+msgid "Failure reasons"
+msgstr ""
+
+#: src/Insights/Admin.php:112
+msgid "Count"
+msgstr ""
+
+#: src/Insights/Admin.php:112
+msgid "Message"
+msgstr ""
+
+#: src/Insights/Admin.php:114
+msgid "Downloads are generated immediately. Leave dates blank for all available data."
+msgstr ""
+
+#: src/Insights/Admin.php:114
+msgid "Export"
+msgstr ""
+
+#: src/Insights/Admin.php:114
+msgid "Payment attempts"
+msgstr ""
+
+#: src/Insights/Admin.php:114
+msgid "Webhook events"
+msgstr ""
+
+#: src/Insights/Admin.php:114
+msgid "Orders and payment details"
+msgstr ""
+
+#: src/Insights/Admin.php:114
+msgid "Customers"
+msgstr ""
+
+#: src/Insights/Admin.php:114
+msgid "Download CSV"
+msgstr ""
+
+#: src/Insights/Reports.php:47
+msgid "Customer cancelled or abandoned"
+msgstr ""
+
+#: src/Migration/FromCray.php:11
+msgid "(set)"
+msgstr ""
+
+#: src/Migration/FromCray.php:11
+msgid "(not set)"
+msgstr ""
+
+#: src/Resolution/Engine.php:15
+msgid "No configured provider supports this currency."
+msgstr ""
+
+#: src/Resolution/Engine.php:16
+msgid "%1$s hosted checkout started. Reference: %2$s"
+msgstr ""
+
+#: src/Resolution/Engine.php:17
+msgid "We could not start the payment. Please try again or choose another payment method."
+msgstr ""
+
+#: src/Resolution/Engine.php:31
+msgid "%s payment failed after checkout; receipt withdrawn for review."
+msgstr ""
+
+#: src/Resolution/Engine.php:31
+msgid "%s reported a failed or reversed payment. The order was placed on hold."
+msgstr ""
+
+#: src/Resolution/Engine.php:31
+msgid "%1$s reports the payment failed: %2$s"
+msgstr ""
+
+#: src/Resolution/Engine.php:31
+msgid "no reason given"
+msgstr ""
+
+#: src/Resolution/Engine.php:35
+msgid "%s payment could not be matched to this order. It remains on hold for review."
+msgstr ""
+
+#: src/Resolution/Engine.php:36
+msgid "%1$s reported a second successful payment for reference %2$s; review for refund."
+msgstr ""
+
+#: src/Resolution/Engine.php:37
+msgid "%1$s payment verified by %2$s. Reference %3$s."
+msgstr ""
+
+#: src/Resolution/Engine.php:40
+msgid "No payment attempt found."
+msgstr ""
+
+#: src/Resolution/Engine.php:40
+msgid "Provider has not confirmed this attempt as successful."
+msgstr ""
+
+#: src/Resolution/Engine.php:40
+msgid "Provider reference does not match the expected reference."
+msgstr ""
+
+#: src/Resolution/Engine.php:40
+msgid "Shortfall must be positive, under one whole currency unit, and in the order currency."
+msgstr ""
+
+#: src/Resolution/Engine.php:40
+msgid "Payment shortfall accepted by %1$s: %2$s minor units."
+msgstr ""
+
+#: src/Resolution/StatusChecks.php:9
+msgid "%1$s status check ended after 6 attempts without a final status (reference %2$s)."
+msgstr ""
+
+#: src/Resolution/StatusGuard.php:10
+msgid "Status change to %1$s blocked: %2$s has not confirmed payment (txn %3$s). Attempted by %4$s. Order kept on hold."
+msgstr ""
+
+#: src/Resolution/StatusGuard.php:10
+msgid "system"
+msgstr ""
